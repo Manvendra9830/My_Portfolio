@@ -5,7 +5,7 @@ export const personalInfo = {
   email: "manvendra9830@gmail.com",
   linkedin: "https://www.linkedin.com/in/manvendra-singh-837874290",
   github: "https://github.com/Manvendra9830",
-  resumeLink: "https://drive.google.com/file/d/14G0-Qty8J9wv_EQE9NxDeISaCoHCYkZQ/view",
+  resumeLink: "https://drive.google.com/file/d/1mUkHTYcRoGQEtUrxn8XHXAcYAD__R--E/view?usp=sharing",
   achievementChips: [
     "AI Intern @ Darwix AI",
     "Ex-Head of Corporate Relations @ T&P Cell",
